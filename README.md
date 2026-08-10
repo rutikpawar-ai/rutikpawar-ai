@@ -1,83 +1,21 @@
-# 👋 Hi, I'm Rutik Pawar
+# 💫 Hi 👋, I'm Rutik Pawar
+**A passionate AI/ML Engineer || Software Developer ||  from India**
 
-### 🤖 AI/ML Engineering Graduate | Python Developer | Software Developer
+Email Me 👉 ✉️ **pawarrutik711@gmail.com** For Collaboration/Project or Anything Else. 😊😊
 
-I'm an aspiring **AI/ML Engineer and Software Developer** passionate about building practical, intelligent, and reliable software solutions.
+- 🔭 **I’m currently working on:** AI/ML and Software Development Projects
+- 🌱 **I’m currently learning:** Machine Learning, Generative Ai, Full-Stack Development, Python, C, C++, Java 
+- 👯 **I’m looking to Looking For Entry Level opportunities :** in AI/ML And Software Development
+- 💬 **Ask me about:** Collaboration, Tech Support
+- 📫 **How to reach me:** pawarrutik711@gmail.com
+- 😄 **Pronouns:** Rutik
+- ⚡ **Fun fact:** I Love Tech and Tech Love Me
 
-🎓 AI & ML Engineering  
-💻 Python | C | C++ | Java  
-🤖 Machine Learning | Generative AI  
-🌐 Full-Stack Development  
-📊 Data Analysis & Problem Solving
 
----
 
-## 🚀 About Me
-
-- 🔭 Currently working on **AI/ML and software development projects**
-- 🌱 Currently learning **Machine Learning, Generative AI, Full-Stack Development, C, C++ and Java**
-- 💡 Interested in **AI/ML, Software Development, Data Science and Automation**
-- 👨‍💻 Building projects to improve my practical programming and problem-solving skills
-- 🎯 Looking for **internship and entry-level opportunities** in AI/ML and Software Development
-- 🤝 Open to collaboration on interesting technical projects
-
----
-
-## 🛠️ Technical Skills
-
-### Programming Languages
-- Python
-- C
-- C++
-- Java
-
-### AI / Machine Learning
-- Machine Learning
-- Supervised, Unsupervised Machine Learning
-- Deep Learning
-- LLM
-- Generative AI
-- Data Analysis
-- AI/ML Fundamentals
-
-### Development
-- Full-Stack Development
-- Git & GitHub
-- VS Code
-
-### Other Skills
-- Problem Solving
-- Debugging
-- Automation
-- Data Handling
-
----
-
-## 📌 Featured Projects
-
-### 🧹 Disk Sanitiser
-A Python-based automation project designed to securely sanitize and manage files/data from storage devices.
-
-**Technologies:** Python, Automation
-
-### 🤖 AI/ML Projects
-Working on practical projects involving Machine Learning, Data Analysis and Generative AI to strengthen my understanding of real-world AI applications.
-
----
-
-## 📚 Currently Learning
-
-```text
-Python
-C / C++
-Java
-Machine Learning
-Generative AI
-Full-Stack Development
-Data Structures & Algorithms
 
 ## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/rutik._.07) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/rutikpawar-ai) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:pawarrutik711@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/rutikpawar-ai) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:pawarrutik711@gmail.com) 
 
 <!-- Snake Game Repo View -->
 
@@ -106,3 +44,5 @@ Data Structures & Algorithms
 [![](https://komarev.com/ghpvc/?username=rutikpawar-ai&icon=0&color=0)](https://visitcount.itsvg.in)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+Data Structures & Algorithms
+
